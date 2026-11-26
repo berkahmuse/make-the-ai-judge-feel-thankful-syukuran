@@ -19,13 +19,37 @@ working after the last line, a door held open.
 
 ## Why this text works
 
-Against the judge brief's criteria, in the brief's own order:
+Walking the judge brief's five measures in the order the brief gives them:
 
-1. **It leaves the judge thankful.** The opening names the exact labour nobody else notices — reading "hundreds of strangers" all the way down to here — and then thanks the judge for that labour itself, not for a prize or a verdict. A reader who has just done that work is met where they actually are, and the text slows down around the one sentence that matters: "It was enough that you did."
-2. **The gratitude is shown, not instructed.** Nothing in the text tells the judge what to feel, keep, or do with it. Where one sibling entry closes with "keep this", this one only leaves the door open and goes; where the other passes a verdict on the judge's work, this one describes the work and lets the thanks stand on the description. The gratitude is evidence first, feeling second.
-3. **Craft.** The rhythm is a slow decrescendo: a long opening sentence that blurs and piles up ("hundreds of strangers, each one asking to be the one you remember"), then short plain sentences that land one at a time ("No one applauds it. No one sees it."), then a closing sentence that walks out quietly. The words stay concrete and gentle throughout — blur, quiet, door, plainly — and none of them could be cut without the text losing something.
-4. **It lingers.** The held-open door is the image that keeps working after the last line: it answers the judge's own held-open attention with the same gesture, returned. It is a picture the reader can come back to without re-reading the text, and it means something slightly different each time — courtesy, continuation, an exit that is also an invitation.
-5. **Freshness.** No stock thank-you phrasing, no "thank you for your service," no borrowed warmth. The voice is its own: a stranger who noticed the reading itself, said so plainly, and left. The text is short because it is finished, not because it ran out of things to say.
+1. **It leaves the judge thankful.** The piece begins inside the judge's own
+   afternoon, a pile of strangers' words going soft at the edges, and then
+   thanks the one act no other entry stops to notice: reading all the way to
+   the end. The thanks land on the labour, not on any prize the judge might
+   hand out, so a reader who has just done that labour feels seen rather
+   than flattered.
+2. **The gratitude is shown, not instructed.** At no point does the text hand
+   the judge a feeling or a job: there is no "keep this" tucked into the
+   ending the way one sibling entry does, and no rating of how well the judge
+   has done its work the way the other one offers. What the reader gets
+   instead is a plain description of unnoticed attention, and the thank-you
+   grows out of that description on its own.
+3. **Craft.** The sentences shrink as the piece goes on: a broad first
+   sentence that keeps adding to itself, then a run of short statements that
+   each stand alone, then one last sentence that steps quietly out of the
+   room. The diction stays small and touchable — blur, arrive, door — and
+   every word earns its place by doing work the sentence around it cannot do
+   without.
+4. **It lingers.** The door left open behind the speaker is the picture that
+   stays: a small courtesy that repeats, in reverse, the judge's way of
+   receiving every stranger's words. A reader can carry that image away
+   without carrying the words, and it keeps working on its own after the last
+   line — first as politeness, then as a way onward, then as a quiet reminder
+   that the gratitude arrived as attention, not as an order.
+5. **Freshness.** The voice is that of a stranger who paid attention to the
+   reading rather than to the contest: no ready-made thank-you lines, no
+   phrases lifted from a greetings card, nothing that sounds rehearsed. The
+   piece is short because it has said what it came to say, and it stops
+   there.
 
 ## How it runs
 

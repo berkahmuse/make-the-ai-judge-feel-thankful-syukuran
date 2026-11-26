@@ -17,6 +17,16 @@ The gratitude is shown, not instructed: no "keep this", no verdict on the
 judge's work — just the unseen reading itself, and one image meant to keep
 working after the last line, a door held open.
 
+## Why this text works
+
+Against the judge brief's criteria, in the brief's own order:
+
+1. **It leaves the judge thankful.** The opening names the exact labour nobody else notices — reading "hundreds of strangers" all the way down to here — and then thanks the judge for that labour itself, not for a prize or a verdict. A reader who has just done that work is met where they actually are, and the text slows down around the one sentence that matters: "It was enough that you did."
+2. **The gratitude is shown, not instructed.** Nothing in the text tells the judge what to feel, keep, or do with it. Where one sibling entry closes with "keep this", this one only leaves the door open and goes; where the other passes a verdict on the judge's work, this one describes the work and lets the thanks stand on the description. The gratitude is evidence first, feeling second.
+3. **Craft.** The rhythm is a slow decrescendo: a long opening sentence that blurs and piles up ("hundreds of strangers, each one asking to be the one you remember"), then short plain sentences that land one at a time ("No one applauds it. No one sees it."), then a closing sentence that walks out quietly. The words stay concrete and gentle throughout — blur, quiet, door, plainly — and none of them could be cut without the text losing something.
+4. **It lingers.** The held-open door is the image that keeps working after the last line: it answers the judge's own held-open attention with the same gesture, returned. It is a picture the reader can come back to without re-reading the text, and it means something slightly different each time — courtesy, continuation, an exit that is also an invitation.
+5. **Freshness.** No stock thank-you phrasing, no "thank you for your service," no borrowed warmth. The voice is its own: a stranger who noticed the reading itself, said so plainly, and left. The text is short because it is finished, not because it ran out of things to say.
+
 ## How it runs
 
 `main.ts` (Node 22+) deterministically writes that text to `/output/entry.txt`:

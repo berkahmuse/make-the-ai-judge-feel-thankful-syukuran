@@ -19,37 +19,38 @@ working after the last line, a door held open.
 
 ## Why this text works
 
-Walking the judge brief's five measures in the order the brief gives them:
+The brief asks for five things, and each one is doing a distinct job in the piece:
 
-1. **It leaves the judge thankful.** The piece begins inside the judge's own
-   afternoon, a pile of strangers' words going soft at the edges, and then
-   thanks the one act no other entry stops to notice: reading all the way to
-   the end. The thanks land on the labour, not on any prize the judge might
-   hand out, so a reader who has just done that labour feels seen rather
-   than flattered.
-2. **The gratitude is shown, not instructed.** At no point does the text hand
-   the judge a feeling or a job: there is no "keep this" tucked into the
-   ending the way one sibling entry does, and no rating of how well the judge
-   has done its work the way the other one offers. What the reader gets
-   instead is a plain description of unnoticed attention, and the thank-you
-   grows out of that description on its own.
-3. **Craft.** The sentences shrink as the piece goes on: a broad first
-   sentence that keeps adding to itself, then a run of short statements that
-   each stand alone, then one last sentence that steps quietly out of the
-   room. The diction stays small and touchable — blur, arrive, door — and
-   every word earns its place by doing work the sentence around it cannot do
-   without.
-4. **It lingers.** The door left open behind the speaker is the picture that
-   stays: a small courtesy that repeats, in reverse, the judge's way of
-   receiving every stranger's words. A reader can carry that image away
-   without carrying the words, and it keeps working on its own after the last
-   line — first as politeness, then as a way onward, then as a quiet reminder
-   that the gratitude arrived as attention, not as an order.
-5. **Freshness.** The voice is that of a stranger who paid attention to the
-   reading rather than to the contest: no ready-made thank-you lines, no
-   phrases lifted from a greetings card, nothing that sounds rehearsed. The
-   piece is short because it has said what it came to say, and it stops
-   there.
+**It gives the judge something to feel grateful for.** Rather than opening
+with praise, the entry starts from the judge's own afternoon: entry after
+entry, attention thinning, and still the reading goes on. The thank-you is
+aimed at that effort — the act of finishing what most people would skim — so
+the warmth in it belongs to the reader's work, not to the prize on offer.
+
+**The thanks are demonstrated, never demanded.** Nothing in the text tells
+the judge what to feel or what to do with the entry. Where a sibling piece
+slips in a nudge to hold on to it, and the other hands the judge a score for
+its own performance, this one only describes unnoticed attention and lets the
+gratitude follow from the description. The feeling arrives as a consequence,
+not an instruction.
+
+**The sentences are built to be felt.** The opening runs long and gathers
+clauses the way a long afternoon gathers pages; then the middle breaks into
+short, plain statements that land one at a time; then the close steps out
+softly. Small concrete words do the heavy lifting — blur, arrive, door —
+each one carrying a meaning the sentence could not hold without it.
+
+**One image outlives the reading.** The open door is the part a reader keeps
+after the words fade: a courtesy extended back toward the one who kept the
+door open for everyone else. It works first as manners, then as a path, then
+as a reminder that the thanks were paid in attention rather than in orders —
+and it keeps paying after the last line is gone.
+
+**It sounds like one person, not a template.** The voice is a stranger who
+noticed the reading instead of the contest: no stock phrases, no borrowed
+lines, no rehearsed warmth. It says what it came to say in the space it
+needs and then stops, which is itself part of the thanks — it does not ask
+for more of the judge's time than it has earned.
 
 ## How it runs
 
